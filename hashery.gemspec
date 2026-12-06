@@ -28,8 +28,8 @@ Gem::Specification.new do |s|
   s.required_ruby_version = '>= 2.7'
 
   s.files = Dir[
-    'lib/**/*.rb', 'alt/**/*.rb', 'demo/**/*', 'test/**/*',
-    '.yardopts', 'README.md', 'HISTORY.md', 'LICENSE.txt', 'NOTICE.txt'
+    'lib/**/*.rb', 'alt/**/*.rb',
+    'README.md', 'HISTORY.md', 'LICENSE.txt', 'NOTICE.txt'
   ]
   s.require_paths    = ['lib']
   s.extra_rdoc_files = ['LICENSE.txt', 'NOTICE.txt', 'HISTORY.md', 'README.md']
