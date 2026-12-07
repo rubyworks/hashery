@@ -29,7 +29,7 @@ Gem::Specification.new do |s|
 
   s.files = Dir[
     'lib/**/*.rb', 'alt/**/*.rb',
-    'README.md', 'HISTORY.md', 'LICENSE.txt', 'NOTICE.txt'
+    '.yardopts', 'README.md', 'HISTORY.md', 'LICENSE.txt', 'NOTICE.txt'
   ]
   s.require_paths    = ['lib']
   s.extra_rdoc_files = ['LICENSE.txt', 'NOTICE.txt', 'HISTORY.md', 'README.md']
